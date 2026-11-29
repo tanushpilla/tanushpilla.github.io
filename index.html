@@ -25,7 +25,7 @@
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@600;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="preload" href="projects/self-balancing-robot/assets/models/robot.glb" as="fetch" crossorigin>
 <script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <style>
@@ -38,6 +38,7 @@
   --accent: #ff6a1f;
   --space: #07080b;
   --display: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --hero: "Unbounded", "Space Grotesk", system-ui, sans-serif;
   --mono: "Space Mono", ui-monospace, Menlo, Consolas, monospace;
   color-scheme: dark;
 }
@@ -80,11 +81,11 @@ img, video { max-width: 100%; display: block; }
 /* Cover */
 .cover { min-height: calc(100vh - 80px); display: flex; flex-direction: column; justify-content: center; padding-top: 40px; padding-bottom: 80px; }
 .tminus { font: 400 13px/1 var(--display); color: var(--accent); letter-spacing: .08em; margin-bottom: 26px; }
-.cover h1 { font: 700 clamp(44px, 6vw, 84px)/1.05 var(--display); letter-spacing: -.02em; margin: 0 0 24px; color: #fff; }
+.cover h1 { font: 800 clamp(34px, 7vw, 80px)/1.05 var(--hero); letter-spacing: -.02em; margin: 0 0 24px; color: #fff; white-space: nowrap; }
 .tabs { display: flex; gap: 28px; margin-bottom: 56px; }
 .tabs a { font: 700 15px/1 var(--mono); color: var(--muted); text-decoration: none; }
 .tabs a:hover { color: var(--accent); }
-.program { display: inline-block; font: 700 clamp(20px, 2.5vw, 30px)/1.5 var(--display); margin: 0 0 40px;
+.program { display: inline-block; font: 600 clamp(13px, 2.2vw, 22px)/1.5 var(--hero); margin: 0 0 40px; white-space: nowrap;
   background: linear-gradient(90deg, #8fe9ff 0%, #6aa8ff 55%, #b28cff 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: drop-shadow(3px 3px 0 #0d1c46); }
 .program .uw { color: #ffd23f; -webkit-text-fill-color: #ffd23f; }
@@ -193,7 +194,7 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
   .inner { padding: 0 20px; }
   .topbar .spacer { display: none; }
 }
-@media (max-width: 560px) { .dhead, .dtext { padding-left: 20px; padding-right: 20px; } }
+@media (max-width: 560px) { .program { white-space: normal; } .dhead, .dtext { padding-left: 20px; padding-right: 20px; } }
 </style>
 </head>
 <body>
@@ -217,7 +218,7 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
       <a href="#projects">projects</a>
       <a href="#contact">contact</a>
     </div>
-    <p class="program">Mechanical Engineering<br>at <span class="uw">University of Waterloo</span></p>
+    <p class="program">Mechanical Engineering at <span class="uw">University of Waterloo</span></p>
     <p class="subline">BASc Co-op · Class of 2031 <span>· currently in 1A</span></p>
     <div class="scrollcue">SCROLL TO EXPLORE <b>↓</b></div>
   </header>
