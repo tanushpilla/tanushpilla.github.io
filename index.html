@@ -154,6 +154,7 @@ dialog.proj::backdrop { background: rgba(5, 6, 9, .78); backdrop-filter: blur(3p
 .dtext ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: color-mix(in srgb, var(--ink) 80%, var(--muted)); }
 .dtext li::marker { color: var(--accent); }
 .dtext h4 { font: 400 12px/1 var(--display); letter-spacing: .06em; color: var(--muted); margin: 8px 0 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.dtext h4:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 .thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .thumbs figure { margin: 0; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: var(--sheet); }
 .thumbs img, .thumbs video { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--sheet); }
@@ -326,6 +327,16 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
       <span class="pill">Drag to rotate · Scroll to zoom</span>
     </div>
     <div class="dtext">
+      <h4>Gallery</h4>
+      <!-- To add a picture: copy one <figure>...</figure>, change the file name and the caption. -->
+      <div class="thumbs">
+        <figure><img src="projects/self-balancing-robot/assets/images/iso-view.jpeg" alt="Full Robot"><figcaption>Full Robot</figcaption></figure>
+        <figure><video src="projects/self-balancing-robot/assets/video/balancing-testv2.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Self Balancing Test"></video><figcaption>Self Balancing Test</figcaption></figure>
+        <figure><img src="projects/self-balancing-robot/assets/images/bot-view.jpeg" alt="Bottom View"><figcaption>Bottom View</figcaption></figure>
+        <figure><img src="projects/self-balancing-robot/assets/images/side-view.jpeg" alt="Side View"><figcaption>Side View</figcaption></figure>
+        <figure><img src="projects/self-balancing-robot/assets/images/top-view.jpeg" alt="Top View"><figcaption>Top View</figcaption></figure>
+        <figure><img src="projects/self-balancing-robot/assets/images/close-up.jpeg" alt="Close Up"><figcaption>Close Up of Electronics</figcaption></figure>
+      </div>
       <p class="lead">A two-wheeled inverted pendulum that drives its wheels under its centre of mass to stay upright. I designed the chassis, wired the electronics and wrote all of the control code.</p>
       <ul>
         <li>Designed a modular chassis in SolidWorks with a high center of mass for slowed fall dynamics</li>
@@ -339,16 +350,6 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
         <div><span>Sensor</span><b>MPU-6050 IMU</b></div>
         <div><span>Drive</span><b>L298N + DC motors</b></div>
         <div><span>Power</span><b>3S LiPo 11.1V 650maH</b></div>
-      </div>
-      <h4>Gallery</h4>
-      <!-- To add a picture: copy one <figure>...</figure>, change the file name and the caption. -->
-      <div class="thumbs">
-        <figure><img src="projects/self-balancing-robot/assets/images/iso-view.jpeg" alt="Full Robot"><figcaption>Full Robot</figcaption></figure>
-        <figure><video src="projects/self-balancing-robot/assets/video/balancing-testv2.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Self Balancing Test"></video><figcaption>Self Balancing Test</figcaption></figure>
-        <figure><img src="projects/self-balancing-robot/assets/images/bot-view.jpeg" alt="Bottom View"><figcaption>Bottom View</figcaption></figure>
-        <figure><img src="projects/self-balancing-robot/assets/images/side-view.jpeg" alt="Side View"><figcaption>Side View</figcaption></figure>
-        <figure><img src="projects/self-balancing-robot/assets/images/top-view.jpeg" alt="Top View"><figcaption>Top View</figcaption></figure>
-        <figure><img src="projects/self-balancing-robot/assets/images/close-up.jpeg" alt="Close Up"><figcaption>Close Up of Electronics</figcaption></figure>
       </div>
       <a href="https://github.com/tanushpilla/SelfBalancingRobot" class="btn" target="_blank" rel="noopener">View Github Repository ↗</a>
     </div>
@@ -371,6 +372,14 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
       <span class="pill">Drag to rotate · Scroll to zoom</span>
     </div>
     <div class="dtext">
+      <h4>Gallery</h4>
+      <!-- To add a picture: copy one <figure>...</figure>, change the file name and the caption. -->
+      <div class="thumbs">
+        <figure><img src="projects/soft-jaws/images/Soft%20Jaw%20Drawing.png" alt="Engineering drawing of the soft jaw" loading="lazy"><figcaption>Engineering drawing</figcaption></figure>
+        <figure><img src="projects/soft-jaws/images/Soft%20Jaw%20Mounted.jpeg" alt="Soft jaws fitted to the bench vise" loading="lazy"><figcaption>Fitted to the vise</figcaption></figure>
+        <figure><img src="projects/soft-jaws/images/Machining%20Soft%20Jaw.jpeg" alt="Machining a soft jaw on the mill" loading="lazy"><figcaption>Machining on the mill</figcaption></figure>
+        <figure><img src="projects/soft-jaws/images/Epoxy%20Magnets.jpeg" alt="Magnets epoxied into the machined pockets" loading="lazy"><figcaption>Magnets epoxied into pockets</figcaption></figure>
+      </div>
       <p class="lead">A pair of aluminium soft jaws that let a bench vise grip round stock without slipping or marking it. I replaced a broken set whose magnets had fallen off. I measured the vise jaws, designed the new ones in SolidWorks, made the engineering drawing, then machined them and fitted the magnets.</p>
       <ul>
         <li>Reverse-engineered the vise's hard jaws and designed L-profile soft jaws whose 0.40 in locating lip sits on top of the vise jaw, so they seat at the same height every time</li>
@@ -385,14 +394,6 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
         <div><span>Envelope</span><b>5.50 × 2.00 × 1.50 in</b></div>
         <div><span>Grooves</span><b>6 · Ø0.125–0.75 in</b></div>
         <div><span>Tolerance</span><b>0.002 in ∥ and ⊥</b></div>
-      </div>
-      <h4>Gallery</h4>
-      <!-- To add a picture: copy one <figure>...</figure>, change the file name and the caption. -->
-      <div class="thumbs">
-        <figure><img src="projects/soft-jaws/images/Soft%20Jaw%20Drawing.png" alt="Engineering drawing of the soft jaw" loading="lazy"><figcaption>Engineering drawing</figcaption></figure>
-        <figure><img src="projects/soft-jaws/images/Soft%20Jaw%20Mounted.jpeg" alt="Soft jaws fitted to the bench vise" loading="lazy"><figcaption>Fitted to the vise</figcaption></figure>
-        <figure><img src="projects/soft-jaws/images/Machining%20Soft%20Jaw.jpeg" alt="Machining a soft jaw on the mill" loading="lazy"><figcaption>Machining on the mill</figcaption></figure>
-        <figure><img src="projects/soft-jaws/images/Epoxy%20Magnets.jpeg" alt="Magnets epoxied into the machined pockets" loading="lazy"><figcaption>Magnets epoxied into pockets</figcaption></figure>
       </div>
       <a href="projects/soft-jaws/images/SoftJawDrawingFinal.pdf.pdf" class="btn" target="_blank" rel="noopener">View engineering drawing ↗</a>
     </div>
