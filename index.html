@@ -254,21 +254,19 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
           <div class="tags"><span class="tag">Arduino</span><span class="tag">C++</span><span class="tag">IMU</span><span class="tag">FDM</span><span class="tag">CAD</span></div>
         </article>
 
-        <!-- PLACEHOLDER: Two-Stage Rocket Trade Study.
-             To make it clickable: change the <div class="card soon"> below to
-             <button class="card" type="button" data-open="p-rocket">...</button> and add a <dialog id="p-rocket">
-             (copy the p-robot dialog). Replace the <div class="ph"> with an <img> or <model-viewer>. -->
-        <article class="entry soon">
-          <div class="card soon">
+        <article class="entry">
+          <button class="card" type="button" data-open="p-jaws" aria-label="Open the Magnetic Soft Jaws project">
             <div class="media">
-              <div class="ph">[ project image ]</div>
-              <span class="badge">IN PROGRESS</span>
+              <!-- 3D preview: projects/soft-jaws/models/ -->
+              <model-viewer src="projects/soft-jaws/models/Soft_Jaw.glb" reveal="manual" loading="eager" auto-rotate rotation-per-second="18deg" interaction-prompt="none" disable-zoom camera-orbit="35deg 65deg auto" shadow-intensity="1" alt="3D model of the magnetic soft jaw"></model-viewer>
+              <span class="badge">3D MODEL</span>
+              <span class="hint">Click to explore ↗</span>
             </div>
-          </div>
-          <div class="title"><h3>Two-Stage Rocket Trade Study</h3><span class="yr">[Year]</span></div>
-          <div class="role">[Focus area · Focus area · Focus area]</div>
-          <p>[One or two sentences describing the project.]</p>
-          <div class="tags"><span class="tag">[Tag]</span><span class="tag">[Tag]</span><span class="tag">[Tag]</span></div>
+          </button>
+          <div class="title"><h3>Magnetic Soft Jaws - Waterloo Rocketry</h3><span class="yr">2026</span></div>
+          <div class="role">Design · CAD · Machining</div>
+          <p>Aluminium soft jaws that let a bench vise grip round stock without slipping or marking it, designed in SolidWorks and machined from 6061.</p>
+          <div class="tags"><span class="tag">SolidWorks</span><span class="tag">Drawings</span><span class="tag">Machining</span><span class="tag">6061 Al</span><span class="tag">DFM</span></div>
         </article>
 
       </div>
@@ -337,6 +335,50 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
         <figure><img src="projects/self-balancing-robot/assets/images/close-up.jpeg" alt="Close Up"><figcaption>Close Up of Electronics</figcaption></figure>
       </div>
       <a href="https://github.com/tanushpilla/SelfBalancingRobot" class="btn" target="_blank" rel="noopener">View Github Repository ↗</a>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="proj" id="p-jaws" aria-labelledby="p-jaws-t">
+  <div class="dhead">
+    <div>
+      <h2 id="p-jaws-t">Magnetic Soft Jaws - Waterloo Rocketry</h2>
+      <div class="role">Design · CAD · Machining</div>
+      <span class="yr">Fall 2026</span>
+    </div>
+    <button class="close" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="dbody">
+    <div class="viewer">
+      <!-- Interactive model: projects/soft-jaws/models/Soft_Jaw.glb -->
+      <model-viewer src="projects/soft-jaws/models/Soft_Jaw.glb" reveal="manual" loading="eager" camera-controls auto-rotate auto-rotate-delay="2000" interaction-prompt="none" shadow-intensity="1" camera-orbit="35deg 65deg auto" alt="3D model of the magnetic soft jaw"></model-viewer>
+      <span class="pill">Drag to rotate · Scroll to zoom</span>
+    </div>
+    <div class="dtext">
+      <p class="lead">A pair of aluminium soft jaws that let a bench vise grip round stock without slipping or marking it. I replaced a broken set whose magnets had fallen off. I measured the vise jaws, designed the new ones in SolidWorks, made the engineering drawing, then machined them and fitted the magnets.</p>
+      <ul>
+        <li>Reverse-engineered the vise's hard jaws and designed L-profile soft jaws whose 0.40 in locating lip sits on top of the vise jaw, so they seat at the same height every time</li>
+        <li>Added six semicircular grooves for round stock: four vertical (Ø0.75, 0.50, 0.25, 0.125 in) and two horizontal (Ø0.50, 0.25 in)</li>
+        <li>Fixed the original failure by machining 0.22 in deep pockets for the magnets and epoxying them in, so they're supported on all sides instead of just stuck to the surface</li>
+        <li>Produced a fully dimensioned drawing with section views, ordinate dimensions and geometric tolerance callouts (0.002 in parallelism and perpendicularity)</li>
+        <li>Machined both jaws from 6061 aluminium</li>
+      </ul>
+      <div class="tags"><span class="tag">SolidWorks</span><span class="tag">Engineering drawings</span><span class="tag">Reverse engineering</span><span class="tag">Machining</span><span class="tag">Design for manufacturing</span></div>
+      <div class="specs">
+        <div><span>Material</span><b>6061 aluminium</b></div>
+        <div><span>Envelope</span><b>5.50 × 2.00 × 1.50 in</b></div>
+        <div><span>Grooves</span><b>6 · Ø0.125–0.75 in</b></div>
+        <div><span>Tolerance</span><b>0.002 in ∥ and ⊥</b></div>
+      </div>
+      <h4>Gallery</h4>
+      <!-- To add a picture: copy one <figure>...</figure>, change the file name and the caption. -->
+      <div class="thumbs">
+        <figure><a href="projects/soft-jaws/images/SoftJawDrawingFinal.pdf.pdf" target="_blank" rel="noopener"><img src="projects/soft-jaws/images/Soft%20Jaw%20Drawing.png" alt="Engineering drawing of the soft jaw" loading="lazy"></a><figcaption>Engineering drawing (click for PDF)</figcaption></figure>
+        <figure><img src="projects/soft-jaws/images/Soft%20Jaw%20Mounted.jpeg" alt="Soft jaws fitted to the bench vise" loading="lazy"><figcaption>Fitted to the vise</figcaption></figure>
+        <figure><img src="projects/soft-jaws/images/Machining%20Soft%20Jaw.jpeg" alt="Machining a soft jaw on the mill" loading="lazy"><figcaption>Machining on the mill</figcaption></figure>
+        <figure><img src="projects/soft-jaws/images/Epoxy%20Magnets.jpeg" alt="Magnets epoxied into the machined pockets" loading="lazy"><figcaption>Magnets epoxied into pockets</figcaption></figure>
+      </div>
+      <a href="projects/soft-jaws/images/SoftJawDrawingFinal.pdf.pdf" class="btn" target="_blank" rel="noopener">View engineering drawing ↗</a>
     </div>
   </div>
 </dialog>
