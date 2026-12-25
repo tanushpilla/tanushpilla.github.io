@@ -379,23 +379,25 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
         <figure><img src="projects/soft-jaws/images/Soft%20Jaw%20Mounted.jpeg" alt="Soft jaws fitted to the bench vise" loading="lazy"><figcaption>Fitted to the vise</figcaption></figure>
         <figure><img src="projects/soft-jaws/images/Machining%20Soft%20Jaw.jpeg" alt="Machining a soft jaw on the mill" loading="lazy"><figcaption>Machining on the mill</figcaption></figure>
         <figure><img src="projects/soft-jaws/images/Epoxy%20Magnets.jpeg" alt="Magnets epoxied into the machined pockets" loading="lazy"><figcaption>Magnets epoxied into pockets</figcaption></figure>
+        <figure><img src="projects/soft-jaws/images/Stress%20Test.png" alt="SolidWorks von Mises stress plot of the soft jaw, peak stress at the wall between the largest groove and the magnet pocket" loading="lazy"><figcaption>SolidWorks Simulation Stress Test</figcaption></figure>
       </div>
-      <p class="lead">A pair of aluminium soft jaws that let a bench vise grip round stock without slipping or marking it. I replaced a broken set whose magnets had fallen off. I measured the vise jaws, designed the new ones in SolidWorks, made the engineering drawing, then machined them and fitted the magnets.</p>
+      <p class="lead">A pair of aluminium soft jaws that help a bench vise hold round stock securely without marking it. I replaced a broken set whose magnets had fallen off. I measured the vise jaws, designed the new ones in SolidWorks, made the engineering drawing, then machined them and fitted the magnets. Afterwards, I ran a stress check to find the weakest point.</p>
       <ul>
-        <li>Reverse-engineered the vise's hard jaws and designed L-profile soft jaws whose 0.40 in locating lip sits on top of the vise jaw, so they seat at the same height every time</li>
+        <li>Reverse-engineered the vise's hard jaws and designed soft jaws whose 0.40 in locating lip sits on top of the vise jaw, so they seat at the same height every time</li>
         <li>Added six semicircular grooves for round stock: four vertical (Ø0.75, 0.50, 0.25, 0.125 in) and two horizontal (Ø0.50, 0.25 in)</li>
-        <li>Fixed the original failure by machining 0.22 in deep pockets for the magnets and epoxying them in, so they're supported on all sides instead of just stuck to the surface</li>
-        <li>Produced a fully dimensioned drawing with section views, ordinate dimensions and geometric tolerance callouts (0.002 in parallelism and perpendicularity)</li>
+        <li>Fixed the original failure by machining 0.22 in deep pockets for the magnets and epoxying them in, so they're supported on every side except the one facing the vise, instead of just stuck to the surface</li>
+        <li>Produced a fully dimensioned drawing with a section view, ordinate dimensions and GD&amp;T: the vise seating face is datum A, with the gripping face parallel and the lip underside perpendicular to it, each within 0.002 in</li>
         <li>Machined both jaws from 6061 aluminium</li>
+        <li>Ran a linear static stress check in SolidWorks SimulationXpress at an estimated 10 kN clamp load. The weak point is the 0.055 in wall between the Ø0.75 in groove and the magnet pocket, with a peak stress of 24.4 MPa and a safety factor of 2.3. In a revision, I would move that groove between the pockets to thicken the wall to 0.275 in</li>
       </ul>
       <div class="tags"><span class="tag">SolidWorks</span><span class="tag">Engineering drawings</span><span class="tag">Reverse engineering</span><span class="tag">Machining</span><span class="tag">Design for manufacturing</span></div>
       <div class="specs">
         <div><span>Material</span><b>6061 aluminium</b></div>
-        <div><span>Envelope</span><b>5.50 × 2.00 × 1.50 in</b></div>
+        <div><span>Envelope</span><b>5.50 × 1.50 × 1.00 in</b></div>
         <div><span>Grooves</span><b>6 · Ø0.125–0.75 in</b></div>
         <div><span>Tolerance</span><b>0.002 in ∥ and ⊥</b></div>
       </div>
-      <a href="projects/soft-jaws/images/SoftJawDrawingFinal.pdf.pdf" class="btn" target="_blank" rel="noopener">View engineering drawing ↗</a>
+      <a href="projects/soft-jaws/images/Soft%20Jaw%20Drawing.pdf" class="btn" target="_blank" rel="noopener">View engineering drawing ↗</a>
     </div>
   </div>
 </dialog>
